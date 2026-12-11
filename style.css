@@ -1,0 +1,156 @@
+
+/* Google Font */
+@import url('https://fonts.googleapis.com/css2?family=Poppins:wght@400;500;600;700;800&display=swap');
+
+/* Global Styling */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: 'Poppins', sans-serif;
+    min-height: 100vh;
+    background: linear-gradient(135deg, #667eea, #764ba2, #f093fb);
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    padding: 25px;
+}
+
+/* Main Container */
+.container {
+    width: 100%;
+    max-width: 550px;
+    padding: 40px;
+    background: rgba(255, 255, 255, 0.95);
+    border: 1px solid rgba(255, 255, 255, 0.5);
+    border-radius: 25px;
+    box-shadow: 0 20px 60px rgba(30, 20, 80, 0.25);
+    backdrop-filter: blur(15px);
+    transition: transform 0.3s ease;
+}
+
+.container:hover {
+    transform: translateY(-5px);
+}
+
+/* Heading */
+h1 {
+    text-align: center;
+    font-size: 32px;
+    font-weight: 800;
+    margin-bottom: 30px;
+    background: linear-gradient(90deg, #5b4bdb, #d946ef);
+    -webkit-background-clip: text;
+    background-clip: text;
+    color: transparent;
+}
+
+/* Labels */
+label {
+    display: block;
+    margin: 18px 0 9px;
+    color: #373052;
+    font-size: 15px;
+    font-weight: 600;
+}
+
+/* Input Fields */
+input {
+    width: 100%;
+    padding: 15px 17px;
+    border: 2px solid #e5e7f0;
+    border-radius: 12px;
+    background: #f8f9ff;
+    color: #292544;
+    font-size: 15px;
+    font-family: inherit;
+    outline: none;
+    transition: all 0.3s ease;
+}
+
+input::placeholder {
+    color: #a0a3b5;
+}
+
+input:focus {
+    border-color: #7665e8;
+    background: white;
+    box-shadow: 0 0 0 4px rgba(118, 101, 232, 0.13);
+}
+
+/* All Buttons */
+button {
+    width: 100%;
+    padding: 14px;
+    margin-top: 17px;
+    border: none;
+    border-radius: 12px;
+    color: white;
+    font-family: inherit;
+    font-size: 15px;
+    font-weight: 700;
+    cursor: pointer;
+    transition: all 0.3s ease;
+}
+
+/* Add Task Button */
+button:first-child {
+    background: linear-gradient(135deg, #667eea, #764ba2);
+    box-shadow: 0 6px 15px rgba(102, 126, 234, 0.3);
+}
+
+button:first-child:hover {
+    transform: translateY(-3px);
+    box-shadow: 0 10px 20px rgba(102, 126, 234, 0.4);
+}
+
+/* Remove Task Button */
+button:nth-child(2) {
+    background: linear-gradient(135deg, #ff6b6b, #ee4266);
+    box-shadow: 0 6px 15px rgba(238, 66, 102, 0.25);
+}
+
+button:nth-child(2):hover {
+    transform: translateY(-3px);
+    box-shadow: 0 10px 20px rgba(238, 66, 102, 0.35);
+}
+
+/* Submit Button */
+button[submit] {
+    background: linear-gradient(135deg, #11998e, #38ef7d);
+    color: #ffffff;
+    box-shadow: 0 6px 15px rgba(17, 153, 142, 0.25);
+}
+
+button[submit]:hover {
+    transform: translateY(-3px);
+    box-shadow: 0 10px 20px rgba(17, 153, 142, 0.35);
+}
+
+/* Footer */
+footer {
+    margin-top: 25px;
+    color: white;
+    font-size: 13px;
+    font-weight: 500;
+    letter-spacing: 1px;
+}
+
+/* Responsive Design */
+@media (max-width: 600px) {
+    .container {
+        padding: 25px 20px;
+    }
+
+    h1 {
+        font-size: 26px;
+    }
+
+    body {
+        padding: 15px;
+    }
+}
